@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="nombre">
+            <h3>Dra. Natalia Gomez</h3>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">inicio</a></li>
+                <li><a href="#">servicios</a></li>
+                <li><a href="#">areas de especializacion</a></li>
+                <li><a href="#">mi enfoque</a></li>
+                <li><a href="#">contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <section class="hero-section">
+         <div class="hero-container">
+            <div class="hero-img">
+                
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Dra. Natalia Gomez">
+            
+            </div>
+            <div>
+                <div class="hero-content">
+                    <h1 class="hero-name">Natalia <br> Gomez</h1>
+
+                </div>
+                <hr>
+                <div class="hero-line">
+                    <h2 class="hero-title">Dra. en Psicoterapia Clinica</h2>
+                </div>
+
+                <p class="hero-description">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet odit dicta delectus libero, sit eaque itaque quod laboriosam tenetur assumenda nostrum incidunt quis consectetur, voluptatem tempore fuga cupiditate, beatae fugiat?
+                    Fuga sequi sint provident eum quod recusandae mollitia, quidem libero, cupiditate, voluptatum repellat. Minus rerum repellat, asperiores sint assumenda ullam iure voluptates eveniet vero placeat enim explicabo aut fugiat numquam.
+                </p>
+
+            </div>
+
+         </div>
+
+    </section>
+
+    <section class="servicios servicios-section">
+
+        <div class="servicios-container">
+            <h2 class="servicios-titulo">Nuestros Servicios</h2>
+            <div class="servicios-grid">
+
+                <div class="servicio-card">
+                    <img src=" 
+https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="terapia individual">
+<h3>Terapia individual</h3>
+<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem ab illum culpa veritatis mollitia voluptatem dolor cum voluptatibus doloribus itaque nostrum fuga quibusdam officia, minima non incidunt, iusto sed vitae.
+Odit tempora molestias reiciendis omnis odio libero aliquid expedita veniam, cum dolorum rem officiis iure culpa fugiat a quis alias ab ratione nostrum modi. Dolores neque nam quam nesciunt harum.</p>
+                </div>
+                <div class="servicio-card">
+                    <img src=" 
+https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="terapia de pareja">
+<h3>Terapia de pareja</h3>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate sapiente unde deserunt, quibusdam reprehenderit similique vitae suscipit eligendi alias fuga debitis perferendis nisi ab quo? Molestiae facilis natus rem molestias!
+Quasi ipsum tempora autem voluptatibus architecto. Ex temporibus, nesciunt doloremque id iure tempora voluptatem culpa illo libero, cupiditate doloribus inventore facilis nemo, impedit ut rem qui aut repudiandae. Magni, officiis.</p>
+                </div>
+                <div class="servicio-card">
+                    <img src=" 
+https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80
+ " alt="terapia familiar">
+<h3>Terapia familiar</h3>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, error consectetur aliquam quisquam nam ipsum facilis ex suscipit officia ad voluptate necessitatibus animi repudiandae labore architecto perferendis quod cumque voluptates.
+Maxime quaerat vero aut sit. Adipisci placeat aspernatur harum minima delectus deserunt provident iste laboriosam quas, nostrum esse eius! Esse libero vero nihil, rerum praesentium ducimus doloribus architecto ab repudiandae!</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+   <section class="contacto-section">
+        <div class="contacto-container">
+            <div class="contacto-image">
+                <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="contacto">
+
+            </div>
+            <div class="contacto-content">
+                <h2>Contacto</h2>
+                <hr>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi neque dolor at laudantium quos perspiciatis nulla ratione natus non asperiores voluptatibus illum eius ea, debitis provident amet tempore ipsum dignissimos!
+                Magni nobis quaerat vitae illo, voluptatum dolor ea vel necessitatibus porro quis reiciendis perspiciatis natus, excepturi aliquam alias sunt? Quo enim similique modi qui odio assumenda cumque vel, consequuntur beatae.</p>
+                    <div class="contacto-info">
+                        <div class="info-columna">
+                            <p>Av. Los Rosales</p>
+                            <p>28021</p>
+                            <p>info@misitio.com</p>
+
+                        </div>
+                        <div class="info-columna">
+                            <p>Tel: 448 567 2301</p>
+                            <p>Consultorio: 448 925 3245</p>
+
+                        </div>
+
+                    </div>
+                    <div class="contacto-user">
+                        <form action="">
+                            <input type="text" placeholder="Nombre" required>
+                            <input type="email" placeholder="email" required>
+                            <textarea rows="4" cols="50"  placeholder="Mensaje"></textarea>
+                            <input type="submit" value="Enviar">
+
+                        </form>
+
+                    </div>
+            </div>
+
+        </div>
+
+   </section>
+   <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <h3>Dra. Natalia Gomez</h3>
+                <p>Psicoterapia Clinica</p>
+                <p> Especialista en Salud Mental</p>
+
+            </div>
+            <div class="footer-redes">
+                <h4>Sigueme en redes sociales</h4>
+                <a href="#" class="red-social"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="red-social"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="red-social"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="red-social"><i class="fa-brands fa-x-twitter"></i></a>
+
+            </div>
+
+        </div>
+
+   </footer>
+
+</body>
+</html>
